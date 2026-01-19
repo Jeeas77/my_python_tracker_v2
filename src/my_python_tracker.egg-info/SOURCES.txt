@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/my_python_tracker/__init__.py
+src/my_python_tracker/__main__.py
+src/my_python_tracker/app.py
+src/my_python_tracker.egg-info/PKG-INFO
+src/my_python_tracker.egg-info/SOURCES.txt
+src/my_python_tracker.egg-info/dependency_links.txt
+src/my_python_tracker.egg-info/top_level.txt
+tests/test_app.py
